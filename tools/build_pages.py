@@ -11,7 +11,7 @@ OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().paren
 IMG = OUT / "assets" / "img"
 
 # Public address of the site. Update when the domain is connected (keep trailing slash).
-SITE_URL = "https://gfrazier620-afk.github.io/backhoe-website/"
+SITE_URL = "https://tfbackhoe.com/"
 # Quote form delivery (FormSubmit: no account; Travis confirms the first email once).
 FORM_ENDPOINT = "https://formsubmit.co/ajax/travfraz@hotmail.com"
 PHONE_TEL = "9514400647"
